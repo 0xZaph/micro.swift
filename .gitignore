@@ -1,0 +1,42 @@
+# Zephyr build artifacts
+build/
+build-*/
+
+# West workspace
+.west/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Compilation artifacts
+*.o
+*.obj
+*.elf
+*.hex
+*.bin
+*.map
+
+# Swift
+.build/
+*.swiftmodule
+*.swiftdoc
+*.swiftsourceinfo
+.swiftpm/
+
+# Temporary files
+*.log
+*.tmp
